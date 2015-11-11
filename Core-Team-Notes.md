@@ -17,6 +17,7 @@ But if they're being abusive or obnoxious don't be afraid to shut them down poli
 # Development Process
 
 * Work on branches for feature or bug fixes in the main repo. 
+* Good practice is to prefix new branch name with your github login (**my-username/my-branch-name**).
 * Open a PR when the branch is ready. Tag a fellow core dev as a reviewer.
 
 # Review Process
