@@ -28,3 +28,4 @@ But if they're being abusive or obnoxious don't be afraid to shut them down poli
 # Issues
 
 * Don't close an issue when a fix lands in master. Only close it when the fix is available in a released version.
+* Github will close an issue that was referenced in a merged commit automatically. Don't worry about it. Let Github do it.
